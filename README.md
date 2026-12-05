@@ -20,7 +20,7 @@ Revista digital brasileira para **adultos com TDAH**: força no máximo, risco s
   - **Kit de Travas Financeiras:** Pix, cartão, débito automático, regra das 24 horas, segunda pessoa, Registrato, autoexclusão de apostas, o que fazer em golpe e em superendividamento. Progresso salvo no aparelho.
   - **Modo Dia Difícil:** botão no alto e no fim de cada página. Mostra uma prioridade, uma ação curta e os telefones de apoio.
   - **Lista de sinais em adultos** (18 itens, DSM-5-TR em palavras próprias; não é teste diagnóstico).
-  - **Guia das leis** (36 leis, decisões e projetos, com filtro).
+  - **Guia das leis** (40 leis, decisões e projetos, com filtro).
 - Cada artigo novo traz **Em resumo**, **grau de evidência**, **Faça agora** (1 a 3 ações no formato verbo + duração), fontes e **Leia também**.
 - Busca, **Central de recursos** (um adulto · uma criança · alguém com quem convivo), tema claro ou escuro, tamanho da letra e botão **Compartilhar**.
 
